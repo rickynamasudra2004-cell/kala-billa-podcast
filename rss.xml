@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Kala Billa Horror Stories</title>
+    <description>Chilling horror stories and supernatural tales from the Kala Billa YouTube channel.</description>
+    <link>https://rickynamasudra2004-cell.github.io/kala-billa-podcast</link>
+    <language>hi</language>
+    <atom:link href="https://rickynamasudra2004-cell.github.io/kala-billa-podcast/rss.xml" rel="self" type="application/rss+xml" />
+    <itunes:author>Kala Billa</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:category text="Fiction" />
+    <itunes:owner>
+      <itunes:name>Kala Billa</itunes:name>
+      <itunes:email>ricky.namasudra2004@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://rickynamasudra2004-cell.github.io/kala-billa-podcast/cover.jpg" />
+  </channel>
+</rss>
