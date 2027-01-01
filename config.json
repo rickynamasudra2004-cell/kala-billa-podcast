@@ -1,12 +1,13 @@
 {
   "title": "Kala Billa Horror Stories",
-  "description": "Chilling horror stories and supernatural tales from the Kala Billa YouTube channel.",
+  "description": "KALA BILLA की हिंदी हॉरर कहानियाँ, अब पॉडकास्ट पर. भूतिया कहानी, डरावनी कहानी, रहस्यमयी घटनाएँ और एक बंगाली भूतिया कहानी. नए एपिसोड समय-समय पर. 18+ सामग्री: कमज़ोर दिल वाले न सुनें.",
   "author": "Kala Billa",
   "email": "ricky.namasudra2004@gmail.com",
   "language": "hi",
   "category": "Fiction",
-  "explicit": "false",
+  "explicit": "true",
   "base_url": "https://rickynamasudra2004-cell.github.io/kala-billa-podcast",
   "cover_image": "https://rickynamasudra2004-cell.github.io/kala-billa-podcast/cover.jpg",
-  "site_url": "https://rickynamasudra2004-cell.github.io/kala-billa-podcast"
+  "site_url": "https://rickynamasudra2004-cell.github.io/kala-billa-podcast",
+  "keywords": "हिंदी हॉरर कहानी, भूतिया कहानी, डरावनी कहानी, हॉरर स्टोरीज़, bhoot, Hindi horror story podcast, KALA BILLA"
 }
